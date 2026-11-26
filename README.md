@@ -1,3 +1,5 @@
+Python prototype for task design. **Java production version: [bug-tracker-java](https://github.com/sushmitha-reddy19/bug-tracker-java). Used to author 3 RL tasks with task-specific rubrics and 6 automated tests.**
+
 # Bug Tracker
 A minimal in-memory bug tracker with a Flask API and React + TypeScript client.
 
